@@ -1,0 +1,7 @@
+# Quick Signature
+
+Minimalist signature pad:
+
+1. **Sign** — Landscape-first canvas supporting touch, stylus pressure/velocity ink, and mouse.
+2. **Done** — Automatically crops whitespace and exports a crisp transparent PNG (`signature.png`).
+3. **Share** — Invokes the native system share sheet (Web Share API) to share the signature image directly.
