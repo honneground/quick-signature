@@ -3,7 +3,6 @@
   "short_name": "Quick Signature",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "landscape",
   "background_color": "#F5F5F7",
   "theme_color": "#18181B",
   "icons": [
